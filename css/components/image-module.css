@@ -1,0 +1,28 @@
+/* ============================================
+   IMAGE MODULE COMPONENT
+   Polaroid-style image cards
+   ============================================ */
+
+.img-module {
+    position: relative;
+    background: var(--border-white);
+    padding: 12px 12px 40px 12px;
+    box-shadow: var(--shadow-soft);
+    transition: transform var(--transition-smooth);
+}
+
+.img-module:hover {
+    transform: translateY(-5px);
+    z-index: var(--z-sticky);
+}
+
+.img-module img {
+    width: 100%;
+    display: block;
+    filter: grayscale(100%) contrast(1.1);
+    transition: filter var(--transition-smooth);
+}
+
+.img-module:hover img {
+    filter: grayscale(0%) sepia(0.2);
+}

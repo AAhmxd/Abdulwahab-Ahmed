@@ -1,0 +1,95 @@
+/* ============================================
+   DESIGN TOKENS
+   Core design system variables
+   ============================================ */
+
+:root {
+    /* ==========================================
+       COLOR PALETTE
+       ========================================== */
+    
+    /* Primary */
+    --bg-paper: #F2EFE9;
+    --ink-black: #0F0F0F;
+    --border-white: #FFFFFF;
+    
+    /* Accent */
+    --accent-clay: #B87333;
+    --accent-blueprint: #1E3A5F;
+    
+    /* Lines & Borders */
+    --line-color: #A09E99;
+    --line-subtle: rgba(0,0,0,0.06);
+    
+    /* Text Scale */
+    --text-primary: #1a1a1a;
+    --text-secondary: #222;
+    --text-body: #333;
+    --text-muted: #444;
+    --text-subtle: #555;
+    --text-faint: #888;
+    --text-ghost: #999;
+    
+    /* ==========================================
+       TYPOGRAPHY
+       ========================================== */
+    
+    --font-display: 'Playfair Display', serif;
+    --font-body-serif: 'Cormorant Garamond', serif;
+    --font-tech: 'Inter', sans-serif;
+    
+    /* Font Sizes */
+    --text-xs: 0.5rem;
+    --text-sm: 0.6rem;
+    --text-base: 0.65rem;
+    --text-md: 0.72rem;
+    --text-lg: 0.8rem;
+    --text-xl: 2rem;
+    --text-2xl: 3rem;
+    
+    /* ==========================================
+       SPACING SCALE
+       ========================================== */
+    
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 12px;
+    --space-lg: 16px;
+    --space-xl: 20px;
+    --space-2xl: 40px;
+    --space-3xl: 60px;
+    --space-4xl: 100px;
+    
+    /* ==========================================
+       EFFECTS
+       ========================================== */
+    
+    /* Shadows */
+    --shadow-soft: 0 10px 30px rgba(0,0,0,0.05);
+    --shadow-medium: 0 15px 40px rgba(0,0,0,0.08);
+    
+    /* Border Radius */
+    --radius-sm: 2px;
+    --radius-md: 4px;
+    --radius-pill: 50%;
+    
+    /* ==========================================
+       ANIMATION
+       ========================================== */
+    
+    --transition-fast: 0.3s ease;
+    --transition-smooth: 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    --duration-scroll: 40s;
+    --duration-scroll-mobile: 50s;
+    
+    /* ==========================================
+       Z-INDEX SCALE
+       ========================================== */
+    
+    --z-base: 1;
+    --z-raised: 2;
+    --z-overlay: 5;
+    --z-sticky: 10;
+    --z-modal: 100;
+    --z-texture: 9999;
+}

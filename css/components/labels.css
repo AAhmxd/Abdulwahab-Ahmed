@@ -1,0 +1,77 @@
+/* ============================================
+   LABELS COMPONENT
+   Technical labels and metadata styling
+   ============================================ */
+
+.tech-label {
+    font-family: var(--font-tech);
+    font-size: var(--text-base);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--text-subtle);
+    display: flex;
+    align-items: center;
+}
+
+/* Line extending after label */
+.tech-label::after {
+    content: "";
+    height: 1px;
+    background: var(--line-color);
+    flex-grow: 1;
+    margin-left: 10px;
+    display: inline-block;
+    min-width: 40px;
+}
+
+/* ============================================
+   LABEL MODIFIERS
+   ============================================ */
+
+/* Reversed label (line before text) */
+.tech-label--reverse::after,
+.tech-label.reverse::after {
+    display: none;
+}
+
+.tech-label--reverse::before,
+.tech-label.reverse::before {
+    content: "";
+    height: 1px;
+    background: var(--line-color);
+    flex-grow: 1;
+    margin-right: 10px;
+    display: inline-block;
+    min-width: 40px;
+}
+
+/* Size modifiers */
+.tech-label--xs {
+    font-size: var(--text-xs);
+}
+
+.tech-label--sm {
+    font-size: var(--text-sm);
+}
+
+/* Color modifiers */
+.tech-label--muted {
+    color: var(--text-ghost);
+}
+
+.tech-label--blueprint {
+    color: var(--accent-blueprint);
+}
+
+.tech-label--clay {
+    color: var(--accent-clay);
+}
+
+/* Spacing modifiers */
+.tech-label--spaced {
+    margin-bottom: var(--space-xl);
+}
+
+.tech-label--spaced-top {
+    margin-top: var(--space-xl);
+}

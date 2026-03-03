@@ -1,0 +1,256 @@
+/* ============================================
+   HERO DOSSIER CARD COMPONENT
+   Bauhaus × Brutalism profile card
+   ============================================ */
+
+/* ============================================
+   CARD SHELL
+   ============================================ */
+
+.profile-card {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 420px;
+    max-height: 480px;
+}
+
+/* ============================================
+   CARD HEADER
+   ============================================ */
+
+.profile-card__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-md) 14px 10px;
+    border-bottom: 1px solid var(--line-color);
+    background: var(--bg-paper);
+}
+
+.profile-card__meta {
+    font-family: var(--font-tech);
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--ink-black);
+}
+
+.profile-card__meta--right {
+    color: var(--accent-blueprint);
+}
+
+/* ============================================
+   SCROLL WINDOW
+   ============================================ */
+
+.profile-card__scroll-window {
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+    background: var(--border-white);
+}
+
+/* Enable manual scroll on hover/focus */
+.profile-card:hover .profile-card__scroll-window,
+.profile-card:focus-within .profile-card__scroll-window {
+    overflow-y: auto;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for hover state */
+.profile-card__scroll-window::-webkit-scrollbar {
+    width: 4px;
+}
+
+.profile-card__scroll-window::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.profile-card__scroll-window::-webkit-scrollbar-thumb {
+    background: var(--line-color);
+    border-radius: 2px;
+}
+
+.profile-card__scroll-window::-webkit-scrollbar-thumb:hover {
+    background: var(--text-subtle);
+}
+
+/* Fade masks top/bottom */
+.profile-card__scroll-window::before,
+.profile-card__scroll-window::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 24px;
+    z-index: var(--z-sticky);
+    pointer-events: none;
+}
+
+.profile-card__scroll-window::before {
+    top: 0;
+    background: linear-gradient(to bottom, var(--border-white) 0%, transparent 100%);
+}
+
+.profile-card__scroll-window::after {
+    bottom: 0;
+    background: linear-gradient(to top, var(--border-white) 0%, transparent 100%);
+}
+
+/* ============================================
+   SCROLL TRACK (Animated)
+   ============================================ */
+
+.profile-card__scroll-track {
+    display: flex;
+    flex-direction: column;
+    animation: profileScroll var(--duration-scroll) linear infinite;
+}
+
+/* Pause animation and reset transform on hover for manual scroll */
+.profile-card:hover .profile-card__scroll-track,
+.profile-card:focus-within .profile-card__scroll-track {
+    animation: none;
+    transform: none;
+}
+
+/* Hide duplicate content block on hover (not needed for manual scroll) */
+.profile-card:hover .profile-card__content[aria-hidden="true"],
+.profile-card:focus-within .profile-card__content[aria-hidden="true"] {
+    display: none;
+}
+
+/* ============================================
+   CONTENT BLOCKS
+   ============================================ */
+
+.profile-card__content {
+    padding: var(--space-lg) 14px;
+}
+
+.profile-card__section {
+    margin-bottom: var(--space-lg);
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line-subtle);
+}
+
+.profile-card__section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+
+.profile-card__heading {
+    font-family: var(--font-tech);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--accent-clay);
+    margin-bottom: var(--space-sm);
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.profile-card__heading::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line-color);
+}
+
+.profile-card__text {
+    font-family: var(--font-tech);
+    font-size: var(--text-md);
+    line-height: 1.5;
+    color: var(--text-body);
+}
+
+.profile-card__text--small {
+    font-size: var(--text-base);
+    color: var(--text-subtle);
+}
+
+.profile-card__text strong {
+    font-weight: 600;
+    color: var(--ink-black);
+}
+
+/* ============================================
+   LISTS
+   ============================================ */
+
+.profile-card__list {
+    list-style: none;
+    padding: 0;
+    margin: 6px 0 0 0;
+}
+
+.profile-card__list li {
+    font-family: var(--font-tech);
+    font-size: 0.62rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+    padding-left: var(--space-md);
+    position: relative;
+    margin-bottom: var(--space-xs);
+}
+
+.profile-card__list li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--accent-blueprint);
+}
+
+/* ============================================
+   TECH STACK TAGS
+   ============================================ */
+
+.profile-card__stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+    margin-top: var(--space-sm);
+}
+
+.profile-card__tag {
+    font-family: var(--font-tech);
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 3px 6px;
+    background: var(--bg-paper);
+    border: 1px solid var(--line-color);
+    color: var(--text-subtle);
+}
+
+/* ============================================
+   CARD FOOTER
+   ============================================ */
+
+.profile-card__footer {
+    padding: 10px 14px;
+    border-top: 1px solid var(--line-color);
+    background: var(--bg-paper);
+}
+
+/* ============================================
+   ANIMATION KEYFRAMES
+   ============================================ */
+
+@keyframes profileScroll {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-50%);
+    }
+}
