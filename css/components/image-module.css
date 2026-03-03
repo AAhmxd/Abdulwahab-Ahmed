@@ -19,10 +19,10 @@
 .img-module img {
     width: 100%;
     display: block;
-    filter: grayscale(100%) contrast(1.1);
+    filter: none;
     transition: filter var(--transition-smooth);
 }
 
 .img-module:hover img {
-    filter: grayscale(0%) sepia(0.2);
+    filter: sepia(0.2);
 }
