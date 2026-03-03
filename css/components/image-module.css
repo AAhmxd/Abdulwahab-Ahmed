@@ -6,7 +6,7 @@
 .img-module {
     position: relative;
     background: var(--border-white);
-    padding: 12px 12px 40px 12px;
+    padding: 12px;
     box-shadow: var(--shadow-soft);
     transition: transform var(--transition-smooth);
 }
